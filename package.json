@@ -1,6 +1,11 @@
 {
   "name": "static-site-boilerplate",
   "version": "0.1.0",
+  "description": "",
+  "author": "",
+  "keywords": [],
+  "bugs": {},
+  "homepage": "",
   "devDependencies": {
     "browser-sync": "^2.26.7",
     "cpx": "^1.5.0",
@@ -11,6 +16,16 @@
     "stylelint-config-recess-order": "^2.0.3",
     "stylelint-config-standard": "^19.0.0",
     "stylelint-scss": "^3.14.2"
+  },
+  "engines": {
+    "node": ">=10",
+    "npm": ">=5"
+  },
+  "license": "MIT",
+  "main": "index.js",
+  "repository": {
+    "url": "https://github.com/shiograph/static-site-boilerplate.git",
+    "type": "git"
   },
   "scripts": {
     "copy": "cpx \"./src/**/*.{html,js,jpg,png,svg}\" \"./dist/\" -w",
