@@ -1,11 +1,10 @@
 {
   "name": "static-site-boilerplate",
+  "description": "A front-end template for building and adatable static web site",
   "version": "0.1.0",
-  "description": "",
-  "author": "",
-  "keywords": [],
-  "bugs": {},
-  "homepage": "",
+  "bugs": {
+    "url": "https://example.com"
+  },
   "devDependencies": {
     "browser-sync": "^2.26.7",
     "cpx": "^1.5.0",
@@ -21,6 +20,10 @@
     "node": ">=10",
     "npm": ">=5"
   },
+  "homepage": "https://example.com",
+  "keywords": [
+    "none"
+  ],
   "license": "MIT",
   "main": "index.js",
   "repository": {
