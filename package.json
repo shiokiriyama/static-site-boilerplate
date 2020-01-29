@@ -1,0 +1,27 @@
+{
+  "name": "static-site-boilerplate",
+  "version": "0.1.0",
+  "devDependencies": {
+    "browser-sync": "^2.26.7",
+    "cpx": "^1.5.0",
+    "node-sass": "^4.13.1",
+    "npm-run-all": "^4.1.5",
+    "prettier": "^1.19.1",
+    "stylelint": "^13.0.0",
+    "stylelint-config-recess-order": "^2.0.3",
+    "stylelint-config-standard": "^19.0.0",
+    "stylelint-scss": "^3.14.2"
+  },
+  "scripts": {
+    "copy": "cpx \"./src/**/*.{html,js,jpg,png,svg}\" \"./dist/\" -w",
+    "css:sass": "node-sass \"./src/scss/style.scss\" \"./dist/css/style.css\" -w",
+    "css:sass:compressed": "node-sass \"./src/scss/style.scss\" \"./dist/css/style.css\" --output-style compressed",
+    "css:sass:expanded": "node-sass \"./src/scss/style.scss\" \"./dist/css/style.css\" --output-style expanded",
+    "lint": "stylelint",
+    "lint:css": "stylelint \"src/scss/**/*.scss\" || echo \"lint faild for some file(s).\"",
+    "lint:css:fix": "stylelint --fix \"src/scss/**/*.scss\" || echo \"lint faild for some file(s).\"",
+    "server": "browser-sync start -s \"./dist/\" -w \"./src/**/*, !node_modules/**/*\"",
+    "server:mode:config": "browser-sync start --config bs-config.js",
+    "start": "run-p server css:sass copy"
+  }
+}
