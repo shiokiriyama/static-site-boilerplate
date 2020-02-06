@@ -26,6 +26,7 @@
   ],
   "license": "MIT",
   "main": "index.js",
+  "private": true,
   "repository": {
     "url": "https://github.com/shiograph/static-site-boilerplate.git",
     "type": "git"
