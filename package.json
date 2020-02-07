@@ -1,7 +1,7 @@
 {
   "name": "static-site-boilerplate",
   "description": "A front-end template for building and adatable static web site",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "bugs": {
     "url": "https://example.com"
   },
