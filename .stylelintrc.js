@@ -7,6 +7,7 @@ module.exports = {
       {
         ignoreAtRules: [
           'function',
+          'return',
           'if',
           'for',
           'each',
