@@ -1,6 +1,7 @@
 /**
  * Mixin
  */
+
 $breakpoints-up: (
   xs: 'screen and (min-width: 320px)',
   sm: 'screen and (min-width: 576px)',
@@ -12,5 +13,38 @@ $breakpoints-up: (
 @mixin media-query-up($breakpoint: md) {
   @media #{map-get($breakpoints-up, $breakpoint)} {
     @content;
+  }
+}
+
+$breakpoints-down: (
+  xs: 'screen and (max-width: 320px)',
+  sm: 'screen and (max-width: 575px)',
+  md: 'screen and (max-width: 767px)',
+  lg: 'screen and (max-width: 991px)',
+  xl: 'screen and (max-width: 1199px)'
+) !default;
+
+@mixin media-query-down($breakpoint: md) {
+  @media #{map-get($breakpoints-down, $breakpoint)} {
+    @content;
+  }
+}
+
+@mixin line-height-crop($line-height) {
+  &::before,
+  &::after {
+    display: block;
+    width: 0;
+    height: 0;
+    margin-top: calc((1 - #{$line-height}) * 0.5em);
+    content: '';
+  }
+
+  &::before {
+    margin-top: calc((1 - #{$line-height}) * 0.5em);
+  }
+
+  &::after {
+    margin-bottom: calc((1 - #{$line-height}) * 0.5em);
   }
 }
