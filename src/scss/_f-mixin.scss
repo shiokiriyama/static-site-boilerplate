@@ -36,7 +36,6 @@ $breakpoints-down: (
     display: block;
     width: 0;
     height: 0;
-    margin-top: calc((1 - #{$line-height}) * 0.5em);
     content: '';
   }
 
