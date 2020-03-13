@@ -1,7 +1,7 @@
 {
-  "name": "static-site-boilerplate",
+  "name": "static-site-generator-boilerplate",
   "description": "A front-end template for building and adatable static web site",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "bugs": {
     "url": "https://example.com"
   },
@@ -41,7 +41,6 @@
     "css:sass": "node-sass \"./src/scss/style.scss\" \"./dist/css/style.css\" -w",
     "css:sass:compressed": "node-sass \"./src/scss/style.scss\" \"./dist/css/style.css\" --output-style compressed",
     "css:sass:expanded": "node-sass \"./src/scss/style.scss\" \"./dist/css/style.css\" --output-style expanded",
-    "lint": "stylelint",
     "lint:css": "stylelint \"src/scss/**/*.scss\" || echo \"lint faild for some file(s).\"",
     "lint:css:fix": "stylelint --fix \"src/scss/**/*.scss\" || echo \"lint faild for some file(s).\"",
     "server": "browser-sync start -s \"./dist/\" -w \"./src/**/*, !node_modules/**/*\"",
