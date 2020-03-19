@@ -1,7 +1,7 @@
 {
   "name": "static-site-generator-boilerplate",
   "description": "A front-end template for building and adatable static web site",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "bugs": {
     "url": "https://example.com"
   },
@@ -13,13 +13,21 @@
   "devDependencies": {
     "browser-sync": "^2.26.7",
     "cpx": "^1.5.0",
+    "imagemin": "^7.0.1",
+    "imagemin-gifsicle": "^7.0.0",
+    "imagemin-keep-folder": "^5.3.2",
+    "imagemin-mozjpeg": "^8.0.0",
+    "imagemin-pngquant": "^8.0.0",
+    "imagemin-svgo": "^7.1.0",
     "node-sass": "^4.13.1",
     "npm-run-all": "^4.1.5",
+    "onchange": "^6.1.0",
     "prettier": "^1.19.1",
+    "rimraf": "^3.0.2",
     "stylelint": "^13.2.1",
-    "stylelint-config-recess-order": "^2.0.3",
+    "stylelint-config-recess-order": "^2.0.4",
     "stylelint-config-standard": "^20.0.0",
-    "stylelint-scss": "^3.14.2"
+    "stylelint-scss": "^3.15.0"
   },
   "engines": {
     "node": ">=10",
@@ -39,12 +47,12 @@
   "scripts": {
     "copy": "cpx \"./src/**/*.{html,js,jpg,png,svg}\" \"./dist/\" -w",
     "css:sass": "node-sass \"./src/scss/style.scss\" \"./dist/css/style.css\" -w",
-    "css:sass:compressed": "node-sass \"./src/scss/style.scss\" \"./dist/css/style.css\" --output-style compressed",
+    "css:sass:compressed": "node-sass \"./src/scss/style.scss\" \"./dist/css/style.css\" --output-style compressed -w",
     "css:sass:expanded": "node-sass \"./src/scss/style.scss\" \"./dist/css/style.css\" --output-style expanded",
-    "lint:css": "stylelint \"src/scss/**/*.scss\" || echo \"lint faild for some file(s).\"",
-    "lint:css:fix": "stylelint --fix \"src/scss/**/*.scss\" || echo \"lint faild for some file(s).\"",
+    "lint:css": "stylelint \"./src/scss/**/*.scss\" || echo \"lint faild for some file(s).\"",
+    "lint:css:fix": "stylelint --fix \"./src/scss/**/*.scss\" || echo \"lint faild for some file(s).\"",
     "server": "browser-sync start -s \"./dist/\" -w \"./src/**/*, !node_modules/**/*\"",
     "server:mode:config": "browser-sync start --config bs-config.js",
-    "start": "run-p server css:sass copy"
+    "start": "run-p server copy css:sass"
   }
 }
