@@ -39,20 +39,27 @@
   ],
   "license": "MIT",
   "main": "index.js",
+  "optionalDependencies": {
+    "fsevents": "^2.1.2"
+  },
   "private": true,
   "repository": {
     "url": "https://github.com/shiograph/static-site-boilerplate.git",
     "type": "git"
   },
   "scripts": {
-    "copy": "cpx \"./src/**/*.{html,js,jpg,png,svg}\" \"./dist/\" -w",
+    "copy:all": "cpx \"./src/**/*.{html,js,jpg,gif,png,svg}\" \"./dist/\" -w",
     "css:sass": "node-sass \"./src/scss/style.scss\" \"./dist/css/style.css\" -w",
-    "css:sass:compressed": "node-sass \"./src/scss/style.scss\" \"./dist/css/style.css\" --output-style compressed -w",
+    "css:sass:compressed": "node-sass \"./src/scss/style.scss\" \"./dist/css/style.css\" --output-style compressed",
     "css:sass:expanded": "node-sass \"./src/scss/style.scss\" \"./dist/css/style.css\" --output-style expanded",
     "lint:css": "stylelint \"./src/scss/**/*.scss\" || echo \"lint faild for some file(s).\"",
     "lint:css:fix": "stylelint --fix \"./src/scss/**/*.scss\" || echo \"lint faild for some file(s).\"",
     "server": "browser-sync start -s \"./dist/\" -w \"./src/**/*, !node_modules/**/*\"",
-    "server:mode:config": "browser-sync start --config bs-config.js",
-    "start": "run-p server copy css:sass"
+    "server:config": "browser-sync start --config bs-config.js",
+    "start": "run-p server copy:all css:sass",
+    "watch": "",
+    "watch:css": "onchange \"./src/scss/**/*.scss\" -- npm run css:sass",
+    "watch:html": "onchange \"./src/*.html\" -- npm run copy:html",
+    "watch:image": "onchange \"./src/img/**/*\" -- npm run image:min"
   }
 }
