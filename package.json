@@ -19,15 +19,15 @@
     "imagemin-mozjpeg": "^8.0.0",
     "imagemin-pngquant": "^8.0.0",
     "imagemin-svgo": "^7.1.0",
-    "node-sass": "^4.13.1",
+    "node-sass": "^4.14.0",
     "npm-run-all": "^4.1.5",
-    "onchange": "^6.1.0",
-    "prettier": "^2.0.4",
+    "onchange": "^7.0.2",
+    "prettier": "^2.0.5",
     "rimraf": "^3.0.2",
-    "stylelint": "^13.3.2",
+    "stylelint": "^13.3.3",
     "stylelint-config-recess-order": "^2.0.4",
     "stylelint-config-standard": "^20.0.0",
-    "stylelint-scss": "^3.16.1"
+    "stylelint-scss": "^3.17.1"
   },
   "engines": {
     "node": ">=10",
@@ -40,7 +40,7 @@
   "license": "MIT",
   "main": "index.js",
   "optionalDependencies": {
-    "fsevents": "^2.1.2"
+    "fsevents": "^2.1.3"
   },
   "private": true,
   "repository": {
